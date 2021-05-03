@@ -15,6 +15,6 @@ Welcome to the Automaton_Project wiki!
 
 * Gabi --> embed State and AutomatonException class in the DFAutomaton
 * Dari --> AutomatonStateException
-* Simo --> TransitionTable
+* Simo --> TransitionTable, "transition_table" branch
 
 **04/05/2021 Deadline**
