@@ -18,3 +18,13 @@ Welcome to the Automaton_Project wiki!
 * Simo --> TransitionTable, "transition_table" branch
 
 **04/05/2021 Deadline**
+
+-------------------------------------------------------------------------------------
+**04/05/2021 Meet 3**
+
+* Gabi --> DFAutomaton (Update to work with char alphabet too, add set-er for entry state) |Print DFAutomaton (automaton_hierarchy branch)
+* Dari --> AutomatonStateException class (BIG 5)| F int (insertion from file) DFAutomaton (automaton_hierarchy branch) 
+* Simo --> TransitionTable (Operator >>), "transition_table" branch, AutomatonException class (BIG 5, remove print)| Operator >> DFAutomaton (automaton_hierarchy branch)
+
+**13/05/2021 10:00/11:00 Deadline**
+-------------------------------------------------------------------------------------
