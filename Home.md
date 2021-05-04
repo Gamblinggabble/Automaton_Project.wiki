@@ -27,4 +27,5 @@ Welcome to the Automaton_Project wiki!
 * Simo --> TransitionTable (Operator >>), "transition_table" branch, AutomatonException class (BIG 5, remove print)| Operator >> DFAutomaton (automaton_hierarchy branch)
 
 **13/05/2021 10:00/11:00 Deadline**
+
 -------------------------------------------------------------------------------------
