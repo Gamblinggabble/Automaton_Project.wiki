@@ -48,4 +48,5 @@ Welcome to the Automaton_Project wiki!
 * Simo --> svg research (how to print the automaton schemes) +presentation
 
 **27/05/2021 Deadline**
+
 -------------------------------------------------------------------------------------
