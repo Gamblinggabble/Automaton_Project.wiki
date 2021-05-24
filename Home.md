@@ -38,4 +38,14 @@ Welcome to the Automaton_Project wiki!
 * Dari --> допълнение + разпознаване на думи 
 * Simo --> сечение + разпознаване на думи 
 
-**23/05/2021 Deadline**
+**24/05/2021 Deadline**
+
+-------------------------------------------------------------------------------------
+**24/05/2021 Meet 5**
+
+* Gabi --> fix bug; svg research (how to print the automaton schemes) +presentation
+* Dari --> svg research (how to print the automaton schemes) +presentation
+* Simo --> svg research (how to print the automaton schemes) +presentation
+
+**27/05/2021 Deadline**
+-------------------------------------------------------------------------------------
